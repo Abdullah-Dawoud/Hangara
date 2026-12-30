@@ -1,0 +1,9 @@
+# exact bytes: the .bat files need CRLF and the models are binary
+* -text
+*.bin binary
+*.npz binary
+*.pt binary
+*.ogg binary
+*.gz binary
+*.mp3 binary
+engine/open/** linguist-vendored

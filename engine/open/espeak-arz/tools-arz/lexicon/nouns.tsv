@@ -1,0 +1,698 @@
+# Nouns inflected for the pronoun suffixes by tools-arz/paradigms.py:
+#   noun	phonemes	plurals	flags	gloss
+# A ة noun goes through -it- (madRasa: madRasti, madRastak, madRasitha);
+# a vowel-final noun lengthens (?abu: ?abu:ja, ?abu:k); 1sg is -i after a
+# consonant, -ja after a vowel. plurals: spelling:phonemes, comma-separated
+# (each also inflected). flags: !spelling suppresses one form.
+مدرسة	madRasa	مدارس:mada:Ris	-	school
+بيت	be:t	بيوت:bju:t	-	house
+اسم	ism	اسامي:?asa:mi	-	name
+أبو	?abu	-	-	father (construct/suffixed)
+أخو	?axu	اخوات:?ixwa:t	-	brother (suffixed)
+أم	?umm	-	-	mother
+أخت	?uxt	-	-	sister
+عربية	AaRabijja	عربيات:AaRabijja:t	-	car
+# ---- nouns (round 2)
+راس	Ra:s	روس:Ru:s	-	head
+وش	wiSS	وشوش:wuSu:S	-	face
+عين	Ae:n	عيون:Auju:n	-	eye
+ودن	widn	ودان:wida:n	!وداني	ear -- وداني is wu+Dani / wu+daːni in the gold
+مناخير	mana:Xi:R	-	-	nose
+أنف	?anf	-	-	nose (learned)
+بق	bu??	-	-	mouth
+سنان	sina:n	-	-	teeth
+ضرس	dHiRs	ضروس:dHuRu:s	-	molar
+لسان	lisa:n	-	-	tongue
+شفايف	Safa:jif	-	-	lips
+دقن	da?n	دقون:du?u:n	-	chin, beard
+شنب	Sanab	شنبات:Sanaba:t	-	moustache
+رقبة	Ra?aba	رقاب:Ri?a:b	-	neck
+كتف	kitf	كتاف:kita:f	-	shoulder
+دراع	diRa:A	دراعات:diRaAa:t	-	arm
+إيد	?i:d	-	-	hand
+صباع	s[uba:A	صوابع:s[awa:biA	-	finger
+ضفر	dHufR	ضوافر:dHawa:fiR	-	fingernail
+رجل	Rigl	-	-	leg, foot
+ركبة	Rukba	ركب:Rukab	-	knee
+بطن	bat[n	بطون:butu:n	-	belly
+ضهر	dHahR	-	-	back
+صدر	s[idR	-	-	chest
+قلب	?alb	قلوب:?ulu:b	-	heart
+كبد	kibd	-	-	liver
+دماغ	dima:gH	-	-	head, brain
+مخ	muXX	-	-	brain
+شعر	SaAR	-	-	hair
+جسم	gism	أجسام:?agsa:m	-	body
+عضم	AadHm	-	-	bone
+وسط	wist[	-	-	waist; middle
+كف	kaff	كفوف:kufu:f	-	palm
+حاجب	Ha:gib	حواجب:Hawa:gib	-	eyebrow
+رمش	RimS	رموش:Rumu:S	-	eyelash
+صوت	s[o:t	أصوات:?as[wa:t	-	voice
+نفس	nafs	-	-	self; soul
+روح	Ru:H	أرواح:?aRwa:H	-	soul
+عقل	Aa?l	عقول:Au?u:l	-	mind
+بال	ba:l	-	-	mind
+مزاج	maza:g	-	-	mood
+ضمير	dHami:R	-	-	conscience
+دم	damm	-	-	blood
+شقة	Sa??a	شقق:Su?a?	-	flat
+أوضة	?o:dHa	أوض:?uwadH	-	room
+مطبخ	mat[baX	مطابخ:mat[a:biX	-	kitchen
+باب	ba:b	أبواب:?abwa:b,بيبان:biba:n	-	door
+شباك	Sibba:k	شبابيك:Saba:bi:k	-	window
+سرير	siRi:R	سراير:saRa:jiR	-	bed
+كرسي	kuRsi	كراسي:kaRa:si	-	chair
+دولاب	dula:b	دواليب:dawali:b	-	wardrobe
+مخدة	maXadda	مخدات:maXadda:t	-	pillow
+بطانية	bat[t[anijja	بطاطين:bat[at[i:n	-	blanket
+غسالة	gHassa:la	غسالات:gHassala:t	-	washing machine
+بوتجاز	butaga:z	-	-	cooker
+تليفون	tilifo:n	تليفونات:tilifona:t	-	telephone
+موبايل	mubajl	موبايلات:mubajla:t	-	mobile phone ?
+تلفزيون	tilivizjo:n	-	-	television
+شاشة	Sa:Sa	شاشات:SaSa:t	-	screen
+ساعة	sa:Aa	ساعات:saAa:t	-	watch, hour
+محفظة	maHfaz[a	محافظ:maHa:fiz[	-	wallet
+قلم	?alam	أقلام:?a?la:m	-	pen
+كراسة	kuRRa:sa	كراريس:kaRaRi:s	-	notebook
+ورقة	waRa?a	ورق:waRa?	-	sheet of paper
+كوباية	kubba:ja	كوبايات:kubbaja:t	-	glass, cup
+طبق	t[aba?	أطباق:?at[ba:?	-	plate
+معلقة	maAla?a	معالق:maAa:li?	-	spoon
+شوكة	So:ka	شوك:Suwak	-	fork
+سكينة	sikki:na	سكاكين:sakaki:n	-	knife
+حلة	Halla	حلل:Hilal	-	cooking pot
+صينية	s[inijja	صواني:s[awa:ni	-	tray
+هدوم	hudu:m	-	-	clothes
+لبس	libs	-	-	clothing
+قميص	?ami:s[	قمصان:?ums[a:n	-	shirt
+بنطلون	bant[alo:n	بنطلونات:bant[alona:t	-	trousers
+جزمة	gazma	جزم:gizam	-	shoe
+شراب	SaRa:b	-	-	socks
+فستان	fusta:n	فساتين:fasati:n	-	dress
+جلابية	gallabijja	جلاليب:galali:b	-	galabiya
+طرحة	t[aRHa	طرح:t[uRaH	-	headscarf
+خاتم	Xa:tim	خواتم:Xawa:tim	-	ring
+سلسلة	silsila	سلاسل:sala:sil	-	chain, necklace
+مكتب	maktab	مكاتب:maka:tib	-	desk, office
+لمبة	lamba	لمب:lumab	-	light bulb
+نور	nu:R	-	-	light
+سجادة	siggada	سجاجيد:sagagi:d	-	carpet
+ستارة	sita:Ra	ستاير:sata:jiR	-	curtain
+حيطة	He:t[a	حيطان:Hit[a:n	-	wall
+أرض	?aRdH	أراضي:?aRa:dHi	-	ground, land
+أسانسير	?asanse:R	-	-	lift
+بلكونة	balako:na	بلكونات:balakona:t	-	balcony
+جنينة	gine:na	جناين:gana:jin	-	garden
+عمارة	Aima:Ra	عماير:Aama:jiR	-	building
+شارع	Sa:RiA	شوارع:Sawa:RiA	-	street
+حارة	Ha:Ra	حواري:Hawa:Ri	-	alley
+مدينة	madi:na	مدن:mudun	-	city
+مكان	maka:n	أماكن:?ama:kin	-	place
+مطعم	mat[Aam	مطاعم:mat[a:Aim	-	restaurant
+قهوة	?ahwa	قهاوي:?aha:wi	-	coffee; cafe
+فلوس	filu:s	-	-	money
+جنيه	gine:h	جنيهات:gineha:t	-	pound
+ميعاد	miAa:d	مواعيد:mawaAi:d	-	appointment
+مخزن	maXzan	مخازن:maXa:zin	-	storeroom
+كورة	ko:Ra	كور:kuwaR	-	ball
+لعبة	liAba	لعب:liAab	-	toy, game
+هدية	hadijja	هدايا:hada:ja	-	gift
+صورة	s[u:Ra	صور:s[uwaR	-	picture
+فيديو	vidju	فيديوهات:vidjuha:t	-	video
+أكل	?akl	-	-	food
+عيش	Ae:S	-	-	bread
+رز	Ruzz	-	-	rice
+لحمة	laHma	لحوم:luHu:m	-	meat
+سمك	samak	-	-	fish
+سمكة	samaka	-	-	a fish
+جبنة	gibna	-	-	cheese
+بيض	be:dH	-	-	eggs
+لبن	laban	-	-	milk
+شاي	Sa:j	-	-	tea
+سكر	sukkaR	-	-	sugar
+ملح	malH	-	-	salt
+عصير	Aas[i:R	-	-	juice
+طماطم	t[ama:t[im	-	-	tomatoes
+بطاطس	bat[a:t[is	-	-	potatoes
+فول	fu:l	-	-	fava beans
+طعمية	t[aAmijja	-	-	falafel
+فطار	fit[a:R	-	-	breakfast
+غدا	gHada	-	-	lunch
+عشا	AaSa	-	-	dinner
+أكلة	?akla	أكلات:?akla:t	-	dish, meal
+شوربة	SuRba	-	-	soup
+زيت	ze:t	زيوت:zuju:t	-	oil
+عسل	Aasal	-	-	honey
+تفاح	tuffa:H	-	-	apples
+موز	mo:z	-	-	bananas
+برتقان	buRtu?a:n	-	-	oranges
+عنب	Ainab	-	-	grapes
+مشروب	maSRu:b	مشروبات:maSRuba:t	-	drink
+دوا	dawa	أدوية:?adwija	-	medicine
+طعم	t[aAm	-	-	taste
+ريحة	Ri:Ha	ريحات:RiHa:t	-	smell
+وصفة	was[fa	وصفات:was[fa:t	-	recipe
+عجينة	Aagi:na	-	-	dough
+لقمة	lu?ma	لقم:lu?am	-	bite
+حتة	Hitta	حتت:Hitat	-	piece, place
+طبيخ	t[abi:X	-	-	cooking
+شغل	SugHl	-	-	work
+مدير	mudi:R	مديرين:mudiRi:n	-	manager
+مدرس	mudaRRis	مدرسين:mudaRRisi:n	-	teacher
+فصل	fas[l	فصول:fus[u:l	-	class(room), chapter
+واجب	wa:gib	-	-	homework, duty
+جامعة	ga:mAa	جامعات:gamAa:t	-	university
+كلية	kullijja	كليات:kullijja:t	-	faculty
+شهادة	Saha:da	شهادات:Sahada:t	-	certificate
+مرتب	muRattab	مرتبات:muRattaba:t	-	salary
+زميل	zimi:l	زملا:zumala	-	colleague
+زميلة	zimi:la	-	-	colleague (f)
+مشروع	maSRu:A	مشاريع:maSaRi:A	-	project
+شركة	SiRka	شركات:SiRka:t	-	company
+وظيفة	waz[i:fa	وظايف:waz[a:jif	-	job
+مهنة	mihna	-	-	profession
+عميل	Aami:l	عملا:Aumala	-	client
+فكرة	fikRa	أفكار:?afka:R	-	idea
+رأي	Ra?j	-	-	opinion
+كلام	kala:m	-	-	words, talk
+سؤال	su?a:l	أسئلة:?as?ila	-	question
+إجابة	?iga:ba	إجابات:?igaba:t	-	answer
+مشكلة	muSkila	مشاكل:maSa:kil	-	problem
+حل	Hall	حلول:Hulu:l	-	solution
+هدف	hadaf	أهداف:?ahda:f	-	goal
+خطة	Xut[t[a	خطط:Xut[at[	-	plan
+قرار	?aRa:R	قرارات:?aRaRa:t	-	decision
+خبرة	XibRa	خبرات:XibRa:t	-	experience
+مستوى	mustawa	مستويات:mustawaja:t	-	level
+دور	do:R	أدوار:?adwa:R	-	role, turn
+حق	Ha??	حقوق:Hu?u:?	-	right
+ذنب	zanb	-	-	sin, fault
+ميزة	mi:za	مميزات:mumajjiza:t	-	advantage
+مصلحة	mas[laHa	مصالح:mas[a:liH	-	interest, errand
+فرصة	fuRs[a	فرص:fuRas[	-	chance
+نجاح	naga:H	-	-	success
+طريقة	t[aRi:?a	طرق:t[uRu?	-	way, method
+طريق	t[aRi:?	-	-	road, way
+موضوع	mawdHu:A	مواضيع:mawadHi:A	-	topic, matter
+رسالة	Risa:la	رسايل:Rasa:jil	-	message, letter
+خبر	XabaR	أخبار:?aXba:R	-	news
+كلمة	kilma	كلمات:kalima:t	-	word
+جملة	gumla	-	-	sentence
+قصة	?is[s[a	قصص:?is[as[	-	story
+سر	siRR	أسرار:?asRa:R	-	secret
+عنوان	Ainwa:n	عناوين:Aanawi:n	-	address
+رقم	Ra?am	أرقام:?aRqa:m	-	number
+تمن	taman	-	-	price
+سعر	siAR	أسعار:?asAa:R	-	price
+لغة	lugHa	لغات:lugHa:t	-	language
+تدريب	tadRi:b	تدريبات:tadRiba:t	-	training
+مجهود	maghu:d	-	-	effort
+إنجاز	?inga:z	إنجازات:?ingaza:t	-	achievement
+مهمة	mahamma	مهمات:mahamma:t	-	task, mission
+يوم	jo:m	أيام:?ajja:m	-	day
+ليلة	le:la	ليالي:laja:li	-	night
+سنة	sana	سنين:sini:n	-	year
+شهر	SahR	شهور:Suhu:R	-	month
+أسبوع	?usbu:A	أسابيع:?asabi:A	-	week
+عمر	AumR	-	-	age, life
+دنيا	dunja	-	-	world, life
+زمن	zaman	-	-	time, era
+ماضي	ma:dHi	-	-	past
+عيد	Ai:d	أعياد:?aAja:d	-	feast
+فرح	faRaH	أفراح:?afRa:H	-	wedding
+أجازة	?aga:za	أجازات:?agaza:t	-	holiday
+ميلاد	mila:d	-	-	birth
+صاحب	s[a:Hib	صحاب:s[uHa:b	-	friend; owner
+صاحبة	s[aHba	صاحبات:s[aHba:t	-	friend (f)
+جوز	go:z	-	-	husband
+مرات	miRa:t	-	-	wife (construct)
+ست	sitt	ستات:sitta:t	-	woman, lady
+راجل	Ra:gil	رجالة:Rigga:la	-	man
+واد	wa:d	ولاد:wila:d	-	boy, lad
+ولد	walad	-	-	boy, son
+بنت	bint	بنات:bana:t	-	girl, daughter
+عيل	Aajjil	عيال:Aija:l	-	kid
+طفل	t[ifl	أطفال:?at[fa:l	-	child
+جار	ga:R	جيران:giRa:n	-	neighbour
+جارة	ga:Ra	-	-	neighbour (f)
+حبيب	Habi:b	حبايب:Haba:jib	-	beloved
+حبيبة	Habi:ba	-	-	beloved (f)
+صديق	s[adi:?	أصدقا:?as[di?a	-	friend
+صديقة	s[adi:?a	صديقات:s[adi?a:t	-	friend (f)
+عم	Aamm	أعمام:?aAma:m	-	paternal uncle
+عمة	Aamma	عمات:Aamma:t	-	paternal aunt
+خال	Xa:l	-	-	maternal uncle
+خالة	Xa:la	خالات:Xala:t	-	maternal aunt
+جد	gidd	جدود:gudu:d	!جد	grandfather
+جدة	gidda	-	-	grandmother
+ابن	ibn	-	-	son
+عيلة	Ae:la	-	-	family
+أسرة	?usRa	-	-	family
+أهل	?ahl	-	-	family, people
+قرايب	?aRa:jib	-	-	relatives
+نسيب	nisi:b	نسايب:nasa:jib	-	in-law
+خطيب	Xat[i:b	-	-	fiance
+خطيبة	Xat[i:ba	-	-	fiancee
+عريس	AaRi:s	عرسان:AiRsa:n	-	bridegroom
+عروسة	AaRu:sa	عرايس:AaRa:jis	-	bride; doll
+ضيف	dHe:f	ضيوف:dHuju:f	-	guest
+دكتور	duktu:R	دكاترة:daka:tRa	-	doctor
+أستاذ	?usta:z	أساتذة:?asatza	-	teacher, Mr
+أستاذة	?usta:za	-	-	teacher (f)
+رئيس	Ra?i:s	رؤسا:Ru?asa	-	president, boss
+ريس	Rajjis	-	-	boss (Cairene)
+كابتن	ka:btin	-	-	captain, coach
+مدرب	mudaRRib	مدربين:mudaRRibi:n	-	coach
+لاعب	la:Aib	لاعيبة:laAi:ba,لاعبين:laAbi:n	-	player
+جمهور	gumhu:R	-	-	audience, fans
+ناس	na:s	-	-	people
+شعب	SaAb	شعوب:SuAu:b	-	people, nation
+أخ	?aX	-	-	brother (learned)
+خدامة	Xadda:ma	-	-	maid
+بواب	bawwa:b	-	-	doorman
+سواق	sawwa:?	سواقين:sawwa?i:n	-	driver
+زوج	zo:g	-	-	husband (formal)
+زوجة	zo:ga	زوجات:zoga:t	-	wife (formal)
+فنان	fanna:n	فنانين:fanna:ni:n	-	artist
+مطرب	mut[Rib	مطربين:mut[Ribi:n	-	singer
+ممثل	mumassil	ممثلين:mumassili:n	-	actor
+مهندس	muhandis	مهندسين:muhandisi:n	-	engineer
+محامي	muHa:mi	محاميين:muHamji:n	-	lawyer
+ظابط	z[a:bit[	ظباط:z[ubba:t[	-	officer
+حرامي	HaRa:mi	حرامية:HaRamijja	-	thief
+عدو	Aadu	أعدا:?aAda	-	enemy
+شيخ	Se:X	شيوخ:Suju:X	-	sheikh
+ملك	malik	ملوك:mulu:k	-	king
+أمير	?ami:R	أمرا:?umaRa	-	prince
+بطل	bat[al	أبطال:?abt[a:l	-	hero, champion
+نجم	nagm	نجوم:nugu:m	-	star
+مشاهد	muSa:hid	مشاهدين:muSahdi:n	-	viewer
+حاجة	Ha:ga	حاجات:Haga:t	-	thing
+خوف	Xo:f	-	-	fear
+أمل	?amal	-	-	hope
+سعادة	saAa:da	-	-	happiness
+راحة	Ra:Ha	-	-	rest, comfort
+صحة	s[iHHa	-	-	health
+مرض	maRadH	أمراض:?amRa:dH	-	illness
+تعب	taAab	-	-	fatigue
+وجع	wagaA	-	-	pain
+ذكريات	zikRaja:t	-	-	memories
+ذكرى	zikRa	-	-	memory
+شخصية	SaXs[ijja	شخصيات:SaXs[ijja:t	-	personality, character
+أخلاق	?aXla:?	-	-	morals, manners
+أدب	?adab	-	-	manners; literature
+كرامة	kaRa:ma	-	-	dignity
+شرف	SaRaf	-	-	honour
+ثقة	si?a	-	-	trust
+حظ	Haz[z[	-	-	luck
+نصيب	nas[i:b	-	-	fate, share
+رزق	Riz?	-	-	livelihood
+عيشة	Ae:Sa	-	-	life, living
+شكل	Sakl	أشكال:?aSka:l	-	shape, look
+لون	lo:n	ألوان:?alwa:n	-	colour
+سبب	sabab	أسباب:?asba:b	-	reason
+غلط	gHalat[	-	-	mistake
+ظروف	z[uRu:f	-	-	circumstances
+موت	mo:t	-	-	death
+إيمان	?i:ma:n	-	-	faith
+دين	di:n	-	-	religion
+عادة	Aa:da	عادات:Aada:t	-	habit, custom
+طبع	t[abA	طباع:t[iba:A	-	nature, temper
+ذوق	zo:?	-	-	taste, tact
+إحساس	?iHsa:s	-	-	feeling
+شعور	SuAu:R	مشاعر:maSa:AiR	-	feeling
+قلق	?ala?	-	-	worry
+زعل	zaAal	-	-	upset
+فرحة	faRHa	-	-	joy
+حزن	Huzn	-	-	sadness
+غضب	gHadHab	-	-	anger
+صبر	s[abR	-	-	patience
+حرية	HuRRijja	-	-	freedom
+رغبة	RagHba	رغبات:RagHba:t	-	desire
+نية	nijja	نوايا:nawa:ja	-	intention
+هم	hamm	هموم:humu:m	-	worry, care
+مصيبة	mus[i:ba	مصايب:mas[a:jib	-	calamity
+مشوار	miSwa:R	مشاوير:maSawi:R	-	errand, trip
+طلب	t[alab	طلبات:t[alaba:t	-	request, order
+اختيار	iXtija:R	اختيارات:iXtijaRa:t	-	choice
+رد	Radd	ردود:Rudu:d	-	reply
+احترام	iHtiRa:m	-	-	respect
+مكانة	maka:na	-	-	status
+قيمة	?i:ma	-	-	value
+أهمية	?ahammijja	-	-	importance
+معنى	maAna	-	-	meaning
+ميول	mujul	-	-	inclinations ?
+هواية	hiwa:ja	هوايات:hiwaja:t	-	hobby
+موهبة	mawhiba	مواهب:mawa:hib	-	talent
+قدرة	?udRa	قدرات:?udRa:t	-	ability
+طاقة	t[a:?a	-	-	energy
+قوة	?uwwa	-	-	strength
+حجم	Hagm	-	-	size
+وزن	wazn	-	-	weight
+طول	t[u:l	-	-	height, length
+سن	sinn	-	-	age; tooth
+جنسية	ginsijja	-	-	nationality
+لهجة	lahga	لهجات:lahga:t	-	dialect, accent
+أصل	?as[l	-	-	origin
+تفكير	tafki:R	-	-	thinking
+نظر	naz[aR	-	-	sight; view
+ضحكة	dHiHka	-	-	laugh
+ابتسامة	ibtisa:ma	-	-	smile
+دموع	dumu:A	-	-	tears
+نوم	no:m	-	-	sleep
+كسل	kasal	-	-	laziness
+جوع	gu:A	-	-	hunger
+عطش	Aat[aS	-	-	thirst
+برد	baRd	-	-	cold
+خير	Xe:R	-	-	good, goodness
+شر	SaRR	-	-	evil
+بركة	baRaka	-	-	blessing
+دعوة	daAwa	دعوات:daAawa:t	-	prayer, invitation
+جواز	gawa:z	-	-	marriage
+طلاق	t[ala:?	-	-	divorce
+علاقة	Aala:?a	علاقات:Aala?a:t	-	relationship
+وضع	wadHA	-	-	situation
+حالة	Ha:la	حالات:Hala:t	-	state, case
+حال	Ha:l	أحوال:?aHwa:l	-	condition
+أعصاب	?aAs[a:b	-	-	nerves
+تركيز	taRki:z	-	-	concentration
+ثقافة	saqa:fa	-	-	culture
+خطأ	Xat[a?	أخطاء:?aXt[a:?	-	error
+جامع	ga:miA	جوامع:gawa:miA	-	mosque
+مستشفى	mustaSfa	مستشفيات:mustaSfaja:t	-	hospital
+صيدلية	s[ajdalijja	صيدليات:s[ajdalijja:t	-	pharmacy
+بنك	bank	بنوك:bunu:k	-	bank
+سوق	su:?	أسواق:?aswa:?	-	market
+ملعب	malAab	ملاعب:mala:Aib	-	stadium, pitch
+مصنع	mas[naA	مصانع:mas[a:niA	-	factory
+قسم	?ism	أقسام:?a?sa:m	-	department; police station
+محطة	maHat[t[a	محطات:maHat[t[a:t	-	station
+مطار	mat[a:R	مطارات:mat[aRa:t	-	airport
+فندق	fundu?	فنادق:fana:di?	-	hotel
+حديقة	Hadi:?a	حدايق:Hada:ji?	-	garden, park
+بحر	baHR	-	-	sea
+جبل	gabal	جبال:giba:l	-	mountain
+صحرا	s[aHRa	-	-	desert
+ميدان	mida:n	ميادين:majadi:n	-	square
+منطقة	mant[i?a	مناطق:mana:t[i?	-	area
+وطن	wat[an	-	-	homeland
+عاصمة	Aa:s[ima	-	-	capital
+قرية	?aRja	-	-	village
+عزبة	Aizba	-	-	hamlet, estate
+غيط	gHe:t[	غيطان:gHit[a:n	-	field
+أوتوبيس	?otobi:s	أوتوبيسات:?otobisa:t	-	bus
+قطر	?at[R	-	-	train
+مترو	mitRu	-	-	metro
+طيارة	t[ajja:Ra	طيارات:t[ajjaRa:t	-	plane
+مركب	maRkib	مراكب:maRa:kib	-	boat
+عجلة	Aagala	عجل:Aagal	-	bicycle, wheel
+موتوسيكل	motosikl	-	-	motorbike
+باسبور	basbo:R	-	-	passport
+بطاقة	bit[a:?a	بطايق:bat[a:ji?	-	ID card
+رخصة	RuXs[a	رخص:RuXas[	-	licence
+كارت	ka:Rt	كروت:kuRu:t	-	card
+برنامج	baRna:mig	برامج:baRa:mig	-	programme
+حلقة	Hal?a	حلقات:Hala?a:t	-	episode, ring
+فيلم	film	أفلام:?afla:m	-	film
+مسلسل	musalsal	مسلسلات:musalsala:t	-	series
+جريدة	gaRi:da	جرايد:gaRa:jid	-	newspaper
+مجلة	magalla	مجلات:magalla:t	-	magazine
+ماتش	matS	ماتشات:matSa:t	-	match
+مركز	maRkaz	مراكز:maRa:kiz	-	centre, position
+كاس	ka:s	-	-	cup
+شمس	Sams	-	-	sun
+قمر	?amaR	-	-	moon
+سما	sama	-	-	sky
+مطر	mat[aR	-	-	rain
+هوا	hawa	-	-	air, wind
+شجرة	SagaRa	شجر:SagaR	-	tree
+وردة	waRda	ورد:waRd	-	rose, flower
+زرع	zaRA	-	-	plants
+كلب	kalb	كلاب:kila:b	-	dog
+قطة	?ut[t[a	قطط:?ut[at[	-	cat
+حصان	His[a:n	أحصنة:?aHs[ina	-	horse
+فرخة	faRXa	-	-	hen
+عصفورة	Aas[fu:Ra	عصافير:Aas[afi:R	-	bird
+نار	na:R	-	-	fire
+تراب	tuRa:b	-	-	dust
+كهربا	kahRaba	-	-	electricity
+غاز	gHa:z	-	-	gas
+نت	nitt	-	-	internet
+شبكة	Sabaka	-	-	network
+رصيد	Ras[i:d	-	-	balance, credit
+باقة	ba:qa	باقات:baqa:t	-	bundle, bouquet
+جهاز	giha:z	أجهزة:?aghiza	-	device; trousseau
+آلة	?a:la	-	-	machine, instrument
+فوطة	fu:t[a	فوط:fuwat[	-	towel
+صابون	s[abu:n	-	-	soap
+فرشة	fuRSa	-	-	brush
+مشط	muSt[	أمشاط:?amSa:t[	-	comb
+ريموت	Rimo:t	-	-	remote control
+شاحن	Sa:Hin	-	-	charger
+سماعة	samma:Aa	سماعات:sammaAa:t	-	headphone, earpiece
+خريطة	XaRi:t[a	خرايط:XaRa:jit[	-	map
+دفتر	daftaR	دفاتر:dafa:tiR	-	notebook
+شغلة	SugHla	-	-	job, task
+سكة	sikka	سكك:sikak	-	way, road
+أسنان	?asna:n	-	-	teeth
+سمع	samA	-	-	hearing
+ذاكرة	za:kRa	-	-	memory
+حرارة	HaRa:Ra	-	-	temperature, fever
+ضغط	dHagHt[	-	-	pressure, blood pressure
+عملية	Aamalijja	عمليات:Aamalijja:t	-	operation
+جرح	gaRH	جروح:guRu:H	-	wound
+إصابة	?is[a:ba	إصابات:?is[aba:t	-	injury
+كحة	kuHHa	-	-	cough
+صالة	s[a:la	صالات:s[ala:t	-	living room, hall
+سطح	sat[H	-	-	roof
+عفش	AafS	-	-	furniture
+كنبة	kanaba	كنب:kanab	-	sofa
+مروحة	maRwaHa	مراوح:maRa:wiH	-	fan
+تكييف	takji:f	-	-	air conditioner
+سخان	saXXa:n	-	-	water heater
+حوض	Ho:dH	-	-	basin, sink
+حنفية	Hanafijja	حنفيات:Hanafijja:t	-	tap
+فرن	fuRn	أفران:?afRa:n	-	oven, bakery
+خلاط	Xalla:t[	-	-	blender
+طاسة	t[a:sa	-	-	frying pan
+ملاية	milajja	ملايات:milajja:t	-	bedsheet
+لحاف	liHa:f	-	-	quilt
+شماعة	Samma:Aa	-	-	hanger
+مقص	ma?as[s[	-	-	scissors
+إبرة	?ibRa	إبر:?ibaR	-	needle
+خيط	Xe:t[	خيوط:Xuju:t[	-	thread
+زرار	ziRa:R	زراير:zaRa:jiR	-	button
+حزام	Haza:m	-	-	belt
+شبشب	SibSib	شباشب:Saba:Sib	-	slipper
+كوتشي	kutSi	-	-	trainers
+بلوزة	bilu:za	-	-	blouse
+عباية	Aaba:ja	-	-	abaya
+حجاب	Higa:b	-	-	headscarf
+قرض	?aRdH	-	-	loan
+ميزانية	mizanijja	-	-	budget
+مصاريف	mas[aRi:f	-	-	expenses
+إيجار	?i:ga:R	-	-	rent
+فاتورة	fatu:Ra	فواتير:fawati:R	-	bill
+حصة	His[s[a	حصص:His[as[	-	share; lesson
+مكسب	maksab	مكاسب:maka:sib	-	gain
+خسارة	Xasa:Ra	-	-	loss
+ربح	RibH	أرباح:?aRba:H	-	profit
+منتج	muntag	منتجات:muntaga:t	-	product
+فرع	faRA	فروع:fuRu:A	-	branch
+إدارة	?ida:Ra	-	-	management
+مجال	maga:l	-	-	field, domain
+تخصص	taXas[s[us[	-	-	specialisation
+دراسة	diRa:sa	-	-	study
+كورس	ko:Rs	-	-	course
+محاضرة	muHadHRa	محاضرات:muHadHRa:t	-	lecture
+نتيجة	nati:ga	-	-	result
+منحة	minHa	-	-	grant
+ملف	milaff	ملفات:milaffa:t	-	file
+اجتماع	igtima:A	اجتماعات:igtimaAa:t	-	meeting
+مقابلة	mu?abla	-	-	interview, meeting
+أجر	?agR	-	-	wage; reward
+ترقية	taR?ijja	-	-	promotion
+صبح	s[ubH	-	-	morning
+ليل	le:l	-	-	night
+نهار	naha:R	-	-	daytime
+لحظة	laHz[a	-	-	moment
+طفولة	t[ufu:la	-	-	childhood
+شباب	Saba:b	-	-	youth
+صراحة	s[aRa:Ha	-	-	frankness
+حقيقة	Ha?i:?a	-	-	truth
+شطارة	Sat[a:Ra	-	-	cleverness
+جمال	gama:l	-	-	beauty
+حلاوة	Hala:wa	-	-	sweetness, beauty
+نضافة	nadHa:fa	-	-	cleanliness
+أمان	?ama:n	-	-	safety
+سلامة	sala:ma	-	-	safety
+عافية	Aafja	-	-	health, strength
+نعمة	niAma	-	-	blessing
+فضل	fadHl	-	-	favour
+ذمة	zimma	-	-	conscience
+رحمة	RaHma	-	-	mercy
+خاطر	Xa:t[iR	-	-	sake; mind
+قدر	?adaR	-	-	fate
+كيف	ke:f	-	-	liking, mood
+شوق	So:?	-	-	longing
+حنان	Hana:n	-	-	tenderness
+غيرة	gHe:Ra	-	-	jealousy
+كره	kuRh	-	-	hatred
+شك	Sakk	-	-	doubt
+خيال	Xaja:l	-	-	imagination
+ضحك	dHiHk	-	-	laughter
+بكا	buka	-	-	crying
+عياط	Aija:t[	-	-	crying
+زعيق	ziAi:?	-	-	shouting
+أسلوب	?uslu:b	-	-	style
+نظام	niz[a:m	-	-	system, regime
+ترتيب	taRti:b	-	-	order, arrangement
+هوية	huwijja	-	-	identity
+سمعة	sumAa	-	-	reputation
+شهرة	SuhRa	-	-	fame
+فشل	faSal	-	-	failure
+أمنية	?umnijja	أمنيات:?umnijja:t	-	wish
+غرض	gHaRadH	أغراض:?agHRa:dH	-	purpose; belongings
+نشاط	naSa:t[	-	-	activity, energy
+رياضة	Rija:dHa	-	-	sport
+سفر	safaR	-	-	travel
+رحلة	RiHla	رحلات:RiHla:t	-	trip
+زيارة	zija:Ra	-	-	visit
+خروجة	XuRu:ga	-	-	outing
+فسحة	fusHa	-	-	outing
+حفلة	Hafla	حفلات:Hafla:t	-	party
+عزومة	Auzu:ma	-	-	invitation, feast
+عزا	Aaza	-	-	condolences
+خطوبة	Xut[u:ba	-	-	engagement
+حفيد	Hafi:d	أحفاد:?aHfa:d	-	grandson
+حفيدة	Hafi:da	-	-	granddaughter
+مدام	mada:m	-	-	madam, wife
+حاج	Ha:gg	-	-	pilgrim, elder
+شيف	Si:f	-	-	chef
+طباخ	t[abba:X	-	-	cook
+صيدلي	s[ajdali	صيادلة:s[aja:dla	-	pharmacist
+موظف	muwaz[z[af	موظفين:muwaz[z[afi:n	-	employee
+صنايعي	s[ana:jAi	صنايعية:s[anajAijja	-	craftsman
+سباك	sabba:k	-	-	plumber
+نجار	nagga:R	-	-	carpenter
+ترزي	taRzi	-	-	tailor
+حلاق	Halla:?	-	-	barber
+بقال	ba??a:l	-	-	grocer
+جزار	gazza:R	-	-	butcher
+طالب	t[a:lib	طلبة:t[alaba	-	student
+تلميذ	tilmi:z	تلامذة:talamza	-	pupil
+جناح	gana:H	-	-	wing, winger
+هداف	hadda:f	-	-	top scorer
+مشجع	muSaggiA	مشجعين:muSaggiAi:n	-	fan
+مصور	mus[awwiR	مصورين:mus[awwiRi:n	-	photographer
+مؤلف	mu?allif	-	-	author
+شاعر	Sa:AiR	شعرا:SuAaRa	-	poet
+رسام	Rassa:m	-	-	painter
+ملحن	mulaHHin	-	-	composer
+زعيم	zaAi:m	-	-	leader
+قسيس	?assi:s	-	-	priest
+إمام	?ima:m	-	-	imam
+خروف	XaRu:f	خرفان:XiRfa:n	-	sheep
+بقرة	ba?aRa	-	-	cow
+جمل	gamal	-	-	camel
+ديك	di:k	-	-	rooster
+بطة	bat[t[a	-	-	duck
+حمامة	Hama:ma	-	-	pigeon
+نحلة	naHla	-	-	bee
+ناموسة	namu:sa	-	-	mosquito
+صرصار	s[aRs[a:R	-	-	cockroach
+أسد	?asad	-	-	lion
+قرد	?iRd	-	-	monkey
+فيل	fi:l	-	-	elephant
+كفتة	kufta	-	-	kofta
+كباب	kaba:b	-	-	kebab
+ملوخية	mulu:Xijja	-	-	molokhia
+بامية	bamja	-	-	okra
+كوسة	ku:sa	-	-	courgettes
+بتنجان	bitinga:n	-	-	aubergine
+خيار	Xija:R	-	-	cucumber; choice
+جزر	gazaR	-	-	carrots
+فلفل	filfil	-	-	pepper
+مانجة	manga	-	-	mango
+بطيخ	bat[t[i:X	-	-	watermelon
+فراولة	faRawla	-	-	strawberries
+جوافة	gawa:fa	-	-	guava
+رمان	Rumma:n	-	-	pomegranate
+بلح	balaH	-	-	dates
+لوز	lo:z	-	-	almonds
+بسكويت	baskawi:t	-	-	biscuits
+زبادي	zaba:di	-	-	yoghurt
+قشطة	?iSt[a	-	-	cream
+خل	Xall	-	-	vinegar
+كمون	kammu:n	-	-	cumin
+بهارات	bahaRa:t	-	-	spices
+صلصة	s[als[a	-	-	tomato sauce
+خميرة	Xami:Ra	-	-	yeast
+رغيف	RagHi:f	أرغفة:?aRgHifa	-	loaf
+توست	to:st	-	-	toast bread
+قصد	?as[d	-	-	intention, meaning
+سلام	sala:m	-	-	peace, greeting
+تحية	taHijja	تحيات:taHijja:t	-	greeting
+مصروف	mas[Ru:f	-	-	pocket money
+صحبة	s[uHba	-	-	company, friendship
+فكر	fikR	-	-	thought
+وجود	wugu:d	-	-	existence, presence
+زمان	zama:n	-	-	old times
+عيب	Ae:b	عيوب:Auju:b	-	fault, shame
+قرب	?uRb	-	-	closeness
+انتباه	intiba:h	-	-	attention
+مسيرة	masi:Ra	-	-	career, march
+فريق	faRi:?	-	-	team
+مساحة	misa:Ha	مساحات:misaHa:t	-	area, space
+كمية	kammijja	-	-	quantity
+بداية	bida:ja	-	-	beginning
+نهاية	niha:ja	-	-	end
+بقية	ba?ijja	-	-	rest, remainder
+تمرين	tamRi:n	تمارين:tama:Ri:n	-	exercise, training
+مسابقة	musab?a	مسابقات:musab?a:t	force	competition
+مسافة	masa:fa	-	-	distance
+رؤية	Ru?ja	-	-	vision, view
+ضمان	dHama:n	-	-	guarantee
+رعاية	RiAa:ja	-	-	care, sponsorship
+حماية	Hima:ja	-	-	protection
+تغذية	tagHzija	-	-	nutrition
+مناعة	mana:Aa	-	-	immunity
+تأمين	ta?mi:n	-	-	insurance
+ميزان	miza:n	-	-	scales, balance
+دخان	duXXa:n	-	-	smoke
+منديل	mandi:l	مناديل:manadi:l	-	tissue, handkerchief
+عصاية	Aas[a:ja	-	-	stick
+طاقية	t[a?ijja	-	-	cap
+برطمان	baRt[ama:n	-	-	jar
+منبه	minabbih	-	-	alarm clock
+كباية	kubba:ja	كبايات:kubbaja:t	-	glass (variant spelling)
+سخونية	suXunijja	-	-	fever
+أصحاب	?as[Ha:b	-	-	friends
+زمايل	zama:jil	-	-	colleagues
+# ---- added 2026-11-29 (v4 round 3)
+تفصيلة	tafs[i:la	تفاصيل:tafa:s[i:l	-	detail
+معلومة	maAlu:ma	معلومات:maAluma:t	-	information
+خدمة	Xidma	خدمات:Xadma:t	-	service
+باقة	ba:qa	باقات:baqa:t	-	bundle, package
+فاتورة	fatu:Ra	فواتير:fawati:R	-	bill, invoice
+شكوى	Sakwa	شكاوي:Saka:wi	-	complaint
+طلبية	t[alabijja	طلبيات:t[alabijja:t	-	order
+# ---- muCaːCaCa nouns (the unstressed a syncopates: musaʕda) and household nouns, v4 round 3
+مساعدة	musaAda	مساعدات:musaAda:t	force	help
+مراجعة	muRagAa	مراجعات:muRagAa:t	force	revision, review
+مشاهدة	muSahda	مشاهدات:muSahda:t	force	viewing
+متابعة	mutabAa	-	force	follow-up
+محاولة	muHawla	محاولات:muHawla:t	force	attempt
+مذاكرة	muzakRa	-	force	studying
+مناقشة	muna?Sa	مناقشات:muna?Sa:t	force	discussion
+معاملة	muAamla	معاملات:muAamla:t	force	treatment, transaction
+مشاركة	muSaRka	مشاركات:muSaRka:t	force	participation
+مواجهة	muwagha	-	force	confrontation
+مكوة	makwa	مكاوي:maka:wi	force	iron (for clothes)
+ملعقة	maAla?a	معالق:maAa:li?	force	spoon
+مكنسة	maknasa	مكانس:maka:nis	force	broom
+خباز	Xabba:z	-	force	baker
+مخزن	maXzan	مخازن:maXa:zin	force	storeroom
+حمام	Hamma:m	حمامات:Hammama:t	-	bathroom (the base is the gold's ħamaːm, pigeons)

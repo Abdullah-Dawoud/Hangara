@@ -1,0 +1,9 @@
+# the portable Python runtime (about 1 GB) ships in the release zip
+/python/
+
+# results
+/out/
+/mcp.json
+
+__pycache__/
+*.pyc
